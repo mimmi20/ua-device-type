@@ -41,7 +41,9 @@ enum Type: string implements TypeInterface
 
     case FonePad = 'fone-pad';
 
-    case FridgeFreezer = 'fridge-freezer';
+    case Fridge = 'fridge';
+
+    case Freezer = 'freezer';
 
     case Laptop = 'laptop';
 
@@ -112,7 +114,8 @@ enum Type: string implements TypeInterface
             'ebookreader', 'ebook-reader', 'ebook reader', 'ereader', 'e-reader' => self::EbookReader,
             'featurephone', 'feature-phone', 'feature phone', 'mobile-feature' => self::FeaturePhone,
             'fonepad', 'fone-pad' => self::FonePad,
-            'fridgefreezer', 'fridge-freezer', 'fridge freezer' => self::FridgeFreezer,
+            'fridge' => self::Fridge,
+            'freezer' => self::Freezer,
             'laptop' => self::Laptop,
             'mediaplayer', 'media-player', 'media player', 'media', 'player' => self::MediaPlayer,
             'mobileconsole', 'mobile-console', 'mobile console', 'gaming-portable' => self::MobileConsole,
@@ -163,7 +166,8 @@ enum Type: string implements TypeInterface
             self::DigitalCamera => 'Digital Camera',
             self::EbookReader => 'Ebook Reader',
             self::FeaturePhone => 'Feature Phone',
-            self::FridgeFreezer => 'Fridge Freezer',
+            self::Fridge => 'Fridge',
+            self::Freezer => 'Freezer',
             self::MediaPlayer => 'Media Player',
             self::MobileConsole => 'Mobile Console',
             self::MobileDevice => 'Mobile Device',
@@ -312,7 +316,8 @@ enum Type: string implements TypeInterface
             self::EbookReader => 'a mobile device with its own screen to read E-Books',
             self::FeaturePhone => 'a mobile device with its own screen, mostly without touch or older platforms',
             self::FonePad => 'a tablet device which is able to make phone calls',
-            self::FridgeFreezer => 'a fridge/freezer with a touch screen',
+            self::Fridge => 'a fridge with a touch screen',
+            self::Freezer => 'a freezer with a touch screen',
             self::Laptop => 'a non-mobile device with its own screen',
             self::MediaPlayer => 'a non-mobile entertainment device with its own screen without the ability to make phone calls',
             self::MobileConsole => 'a mobile device with its own screen without ability to make phone calls, mainly used to gaming',
