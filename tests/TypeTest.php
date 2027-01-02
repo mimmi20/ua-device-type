@@ -808,4 +808,22 @@ final class TypeTest extends TestCase
             ],
         ];
     }
+
+    /** @throws ExpectationFailedException */
+    public function testNull(): void
+    {
+        $result = Type::fromName(name: null);
+
+        self::assertSame('unknown', $result->getType());
+        self::assertSame('Unknown', $result->getName());
+        self::assertFalse($result->isMobile());
+        self::assertFalse($result->isDesktop());
+        self::assertFalse($result->isConsole());
+        self::assertFalse($result->isTv());
+        self::assertFalse($result->isPhone());
+        self::assertFalse($result->isTablet());
+        self::assertFalse($result->hasDisplay());
+        self::assertFalse($result->hasTouch());
+        self::assertSame('an unknown device', $result->getDescription());
+    }
 }

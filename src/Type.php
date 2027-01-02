@@ -102,7 +102,7 @@ enum Type: string implements TypeInterface
             return self::Unknown;
         }
 
-        return match (mb_strtolower($name)) {
+        return match (mb_strtolower($name, 'UTF-8')) {
             'bot' => self::Bot,
             'brailledisplay', 'braille-display' => self::Brailledisplay,
             'brailletouch', 'braille-touch' => self::Brailletouch,
