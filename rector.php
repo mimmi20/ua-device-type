@@ -3,7 +3,7 @@
 /**
  * This file is part of the ua-device-type package.
  *
- * Copyright (c) 2015-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2015-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -15,9 +15,7 @@ use Rector\Config\RectorConfig;
 use Rector\DeadCode\Rector\If_\RemoveAlwaysTrueIfConditionRector;
 use Rector\DeadCode\Rector\If_\RemoveDeadInstanceOfRector;
 use Rector\DeadCode\Rector\StaticCall\RemoveParentCallWithoutParentRector;
-use Rector\Php84\Rector\MethodCall\NewMethodCallWithoutParenthesesRector;
 use Rector\PHPUnit\CodeQuality\Rector\Class_\PreferPHPUnitThisCallRector;
-use Rector\PHPUnit\CodeQuality\Rector\Class_\YieldDataProviderRector;
 use Rector\PHPUnit\CodeQuality\Rector\ClassMethod\NoSetupWithParentCallOverrideRector;
 use Rector\PHPUnit\CodeQuality\Rector\FuncCall\AssertFuncCallToPHPUnitAssertRector;
 use Rector\ValueObject\PhpVersion;
@@ -34,9 +32,6 @@ return RectorConfig::configure()
         typeDeclarations: true,
         typeDeclarationDocblocks: true,
         namedArgs: true,
-        instanceOf: true,
-        if: true,
-        earlyReturn: true,
         phpunitCodeQuality: true,
         phpunitNarrowAsserts: true,
         phpunitMockToStub: true,
@@ -48,10 +43,8 @@ return RectorConfig::configure()
         RemoveDeadInstanceOfRector::class,
         RemoveAlwaysTrueIfConditionRector::class,
         RemoveParentCallWithoutParentRector::class,
-        NewMethodCallWithoutParenthesesRector::class,
         PreferPHPUnitThisCallRector::class,
         AssertFuncCallToPHPUnitAssertRector::class,
-        YieldDataProviderRector::class,
         NoSetupWithParentCallOverrideRector::class,
     ])
     ->withoutParallel()
